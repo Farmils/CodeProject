@@ -1,0 +1,32 @@
+#main-element{
+    /*width: 100%;*/
+    background-color: mediumslateblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+
+}
+#sign-div{
+    display: flex;
+    justify-content: end;
+    padding-right: 5rem;
+    height: 50px;
+
+}
+#sign-button{
+    border-radius: 10px;
+    border: none;
+    background-color: honeydew;
+    text-align: center;
+
+}
+#name{
+    font-size: large;
+    font-weight: bold;
+    font-family: fantasy;
+    color: lime;
+    padding-left: 5rem;
+    text-decoration: none;
+}
